@@ -19,7 +19,7 @@ Ce guide est destiné aux développeurs souhaitant maintenir ou faire évoluer l
 - Les tests unitaires
 - Les pistes d'évolution futures
 
-## 🚀 À propos du projet
+## À propos du projet
 
 Ce projet a été développé par l'équipe **EKIP** dans le cadre de l'unité d'enseignement **GL02** à l'**Université de Technologie de Troyes (UTT)**.
 
