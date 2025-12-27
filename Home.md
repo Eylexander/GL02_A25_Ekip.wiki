@@ -1,34 +1,21 @@
 # Bienvenue sur le Wiki de GIFT CLI
 
-Ce wiki contient toute la documentation nécessaire pour utiliser et développer l'outil **GIFT CLI**, un utilitaire en ligne de commande pour gérer une banque de questions au format GIFT pour le ministère de l'Éducation nationale de Sealand (SRYEM).
+Ce wiki contient toute la documentation nécessaire pour utiliser et développer l'outil **GIFT CLI**.
 
 ## Documentation
 
 ### [Guide de Démarrage Utilisateur](https://github.com/Eylexander/GL02_A25_Ekip/wiki/User-Guide)
-Ce guide est destiné aux enseignants et gestionnaires. Il explique comment :
-- Installer l'outil
-- Rechercher des questions
-- Composer et exporter des examens
-- Simuler des examens
-- Générer des VCards
+Pour apprendre à installer et utiliser le logiciel.
 
 ### [Guide du Développeur](https://github.com/Eylexander/GL02_A25_Ekip/wiki/Developer-Guide)
-Ce guide est destiné aux développeurs souhaitant maintenir ou faire évoluer le projet. Il couvre :
-- L'architecture du code
-- L'organisation des modules
-- Les tests unitaires
-- Les pistes d'évolution futures
+Pour comprendre l'architecture et contribuer au code.
 
-## À propos du projet
+## Qualité et Tests
 
-Ce projet a été développé par l'équipe **EKIP** dans le cadre de l'unité d'enseignement **GL02** à l'**Université de Technologie de Troyes (UTT)**.
+### [Plan de Tests et Validation](https://github.com/Eylexander/GL02_A25_Ekip/wiki/Test-Plan)
+Consultez notre plan de tests complet (Scénarios et Cas de Tests) pour valider le bon fonctionnement de l'application.
 
-### Fonctionnalités Clés
-- **Gestion de banque de questions** : Recherche, statistiques, filtrage.
-- **Création d'examens** : Sélection interactive, validation des contraintes (15-20 questions).
-- **Interopérabilité** : Support complet du format GIFT (Moodle) et VCard (RFC 6350).
-- **Simulation** : Interface interactive pour passer des examens blancs.
-- **Analyse** : Comparaison de profils d'examens et contrôle qualité.
+> **Note** : Le document complet avec les résultats d'exécution est disponible ici : [Lien vers le document partagé (Google Doc)](https://docs.google.com/document/d/1HE5ZJkrmAD8ZZz0fzWmxHlbmno0wshB8QTZm97SHNDQ/)
 
 ---
 *Dernière mise à jour : Décembre 2025*
