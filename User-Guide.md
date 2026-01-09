@@ -110,10 +110,10 @@ node index.js exam-init "Examen de Grammaire Anglaise"
 ```
 
 ### 3.2 Ajouter des Questions
-Spécifiez le fichier source et le titre exact de la question :
+Spécifiez le chemin du fichier source et le titre exact de la question :
 ```bash
-node index.js exam-add "U1-p7-Adverbs.gift" "U1 p7 Adverbs GR 1.1"
-node index.js exam-add "U2-p22-Gra-Ing_or_inf.gift" "U2 p22 6.1a – Verb patterns -ing or inf"
+node index.js exam-add ./data/U1-p7-Adverbs.gift "U1 p7 Adverbs GR 1.1"
+node index.js exam-add ./data/U2-p22-Gra-Ing_or_inf.gift "U2 p22 6.1a – Verb patterns -ing or inf"
 ```
 
 💡 **Astuce :** Utilisez `node index.js search` pour trouver les titres exacts des questions.
@@ -172,7 +172,7 @@ node index.js exam-clear
 ### Commande Rapide (Test)
 Pour tester rapidement, ajoutez 15 questions en une commande :
 ```bash
-node index.js exam-init "My Exam" && node index.js exam-add "EM-U4-p32_33-Review.gift" "EM U4 p32 Review 1 MultiChoice" && node index.js exam-add "EM-U4-p32_33-Review.gift" "EM U4 p32 Review 2 OpenCloze" && node index.js exam-add "EM-U4-p32_33-Review.gift" "EM U4 p33 Review 3 Word formation" && node index.js exam-add "EM-U4-p32_33-Review.gift" "EM U4 p33 Review 4.1 more irritating than" && node index.js exam-add "EM-U4-p32_33-Review.gift" "EM U4 p33 Review 4.2 interesting for/to" && node index.js exam-add "EM-U4-p32_33-Review.gift" "EM U4 p33 Review 4.3 so excited by/about" && node index.js exam-add "EM-U42-Ultimate.gift" "EM U42 Ultimate q1" && node index.js exam-add "EM-U42-Ultimate.gift" "EM U42 Ultimate q2" && node index.js exam-add "EM-U5-p34-Gra-Expressions_of_quantity.gift" "EM U5 p34 Gra1.1" && node index.js exam-add "EM-U5-p34-Gra-Expressions_of_quantity.gift" "EM U5 p34 Gra1.2" && node index.js exam-add "EM-U5-p34-Gra-Expressions_of_quantity.gift" "EM U5 p34 Gra1.3" && node index.js exam-add "EM-U5-p34-Gra-Expressions_of_quantity.gift" "EM U5 p34 Gra1.4" && node index.js exam-add "EM-U5-p34-Gra-Expressions_of_quantity.gift" "EM U5 p34 Gra1.5" && node index.js exam-add "EM-U5-p34-Gra-Expressions_of_quantity.gift" "EM U5 p34 Gra1.6" && node index.js exam-add "EM-U5-p34-Gra-Expressions_of_quantity.gift" "EM U5 p34 Gra1.7"
+node index.js exam-init "My Exam" && node index.js exam-add ./data/EM-U4-p32_33-Review.gift "EM U4 p32 Review 1 MultiChoice" && node index.js exam-add ./data/EM-U4-p32_33-Review.gift "EM U4 p32 Review 2 OpenCloze" && node index.js exam-add ./data/EM-U4-p32_33-Review.gift "EM U4 p33 Review 3 Word formation" && node index.js exam-add ./data/EM-U4-p32_33-Review.gift "EM U4 p33 Review 4.1 more irritating than" && node index.js exam-add ./data/EM-U4-p32_33-Review.gift "EM U4 p33 Review 4.2 interesting for/to" && node index.js exam-add ./data/EM-U4-p32_33-Review.gift "EM U4 p33 Review 4.3 so excited by/about" && node index.js exam-add ./data/EM-U42-Ultimate.gift "EM U42 Ultimate q1" && node index.js exam-add ./data/EM-U42-Ultimate.gift "EM U42 Ultimate q2" && node index.js exam-add ./data/EM-U5-p34-Gra-Expressions_of_quantity.gift "EM U5 p34 Gra1.1" && node index.js exam-add ./data/EM-U5-p34-Gra-Expressions_of_quantity.gift "EM U5 p34 Gra1.2" && node index.js exam-add ./data/EM-U5-p34-Gra-Expressions_of_quantity.gift "EM U5 p34 Gra1.3" && node index.js exam-add ./data/EM-U5-p34-Gra-Expressions_of_quantity.gift "EM U5 p34 Gra1.4" && node index.js exam-add ./data/EM-U5-p34-Gra-Expressions_of_quantity.gift "EM U5 p34 Gra1.5" && node index.js exam-add ./data/EM-U5-p34-Gra-Expressions_of_quantity.gift "EM U5 p34 Gra1.6" && node index.js exam-add ./data/EM-U5-p34-Gra-Expressions_of_quantity.gift "EM U5 p34 Gra1.7"
 ```
 
 ### Gestion des Erreurs
@@ -181,7 +181,7 @@ Le système détecte et signale :
 - ✗ **Question dupliquée** : "Cette question est déjà dans l'examen. Veuillez en choisir une autre."
 - ✗ **Limite dépassée** : "Un examen ne peut contenir plus de 20 questions."
 - ✗ **Question inexistante** : "La question '[titre]' n'a pas été trouvée dans [fichier]"
-- ✗ **Fichier introuvable** : "Le fichier '[fichier]' n'existe pas dans [répertoire]"
+- ✗ **Fichier introuvable** : "Le fichier '[chemin vers le ficher]' n'existe pas"
 
 ---
 
